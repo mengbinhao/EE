@@ -38,13 +38,22 @@
   > We'd better talk face to face
 - be satisfied with + noun
 - Is there xxx around here?
+- Let's go for + noun
 - I don't know if + clause
+- I am just trying to do 我只是想
+  > I am just trying to help
+  > I am just trying to figure it out
+  > I am just trying to make it clear
 - I apologize for noun | doing
   > I apologize for keeping you waiting so long
   > I apologize for being late
   > I apologize for disturbing you
   > I apologize for the trouble
 - I am really into noun | doing 喜欢
+- I am not huge on  noun | doing
+  > I am not huge on drinking alcohol /'ælkəhɔːl/
+  > I am not huge on parties
+  > I am not huge on crowded places
 - be meant to be (命中注定 / 本该是)
   > If it is meant to be, it will be
   > You were meant to be braver
@@ -71,7 +80,7 @@
   > Can I drop by your place?
   > He just drop by to say hello
   > I'll drop by to pick up my package
-- I am struggling with
+- I am struggling with 苦苦應付
   > I'm struggling with bad sleep
   > I'm struggling with weight loss
   > I'm struggling with traffic
@@ -80,3 +89,23 @@
   > I don't care what others say
   > I don't care what you think
   > I don't care if it's late
+- It occurred to me that + clause  突然想到
+  > It occurred to me that I had meet her.
+  > It occurred to me that it would rain today.
+  > It occurred to me that you might need help.
+  > It occurred to me that I should call her.
+- I'd rather + v
+  > I'd rather stay at home
+  > I'd rather not talk about it.
+  > I'd rather give up
+  > I'd rather sleep early
+  > I'd rather tell the truth
+- It's not that 并不是
+  > It's not that I don't want to go, I just have no time today
+  > It's not that I am angry, I just need a little disappointed
+  > It's not that I don't care, I just don't know what to say
+  > It's not that the food tastes bad, I just have no appetite
+- I get the hang of + noun / doing
+  > I get the hang of cooking
+  > I get the hang of this method
+  > I get the hang of this process
